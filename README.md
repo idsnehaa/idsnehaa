@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hey, I'm Snehaa!
+
+📊 Economics Honors at Madras school of Economics
+💻 Data Science at IIT Madras 
+🤖 Exploring AI, Machine Learning & Analytics
+📈 Interested in Economics, Data-Driven Decision Making, and Problem Solving
+
+I enjoy building projects that combine analytical thinking with technology to create meaningful impact.
+
 
 <!--
 **idsnehaa/idsnehaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
