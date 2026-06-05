@@ -1,9 +1,9 @@
 ## Hey, I'm Snehaa!
 
-📊 Economics Honors at Madras school of Economics
-💻 Data Science at IIT Madras 
-🤖 Exploring AI, Machine Learning & Analytics
-📈 Interested in Economics, Data-Driven Decision Making, and Problem Solving
+📊 Economics Honors at Madras school of Economics 
+💻 Data Science at IIT Madras  
+🤖 Exploring AI, Machine Learning & Analytics 
+📈 Interested in Economics, Data-Driven Decision Making, and Problem Solving 
 
 I enjoy building projects that combine analytical thinking with technology to create meaningful impact.
 
